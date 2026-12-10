@@ -1,0 +1,56 @@
+skin_type,brand,product,product_type,main_ingredient,price_cad,url
+oily,The Ordinary,Niacinamide 10% + Zinc 1% Serum for Oily Skin,serum,Niacinamide + zinc,6.60,https://www.sephora.com/ca/en/product/the-ordinary-deciem-niacinamide-10-zinc-1-P427417
+oily,The Ordinary,Salicylic Acid 2% Exfoliating Acne Solution,treatment,Salicylic acid,8.69,https://www.sephora.com/ca/en/product/salicylic-acid-2-exfoliating-acne-solution-P502091
+oily,The Ordinary,Hyaluronic Acid 2% + B5 Hydrating Serum with Ceramides,serum,Hyaluronic acid,12.00,https://www.sephora.com/ca/en/product/the-ordinary-hyaluronic-acid-2-b5-hydrating-serum-P427419
+oily,The Ordinary,Glucoside Gentle Foaming Cleanser for Oily Skin,cleanser,Gentle glucoside cleansers,14.80,https://www.sephora.com/ca/en/product/the-ordinary-glucoside-foaming-cleanser-P505274
+oily,The Ordinary,Azelaic Acid Suspension 10% Cream for Redness and Blemish-Prone Skin,treatment,Azelaic acid,15.80,https://www.sephora.com/ca/en/product/the-ordinary-deciem-azelaic-acid-suspension-10-P427411
+oily,The Ordinary,Glycolic Acid 7% Exfoliating and Brightening Daily Toner,toner,Glycolic acid,15.80,https://www.sephora.com/ca/en/product/the-ordinary-deciem-glycolic-acid-7-toning-solution-P427406
+oily,The Ordinary,Natural Moisturizing Factors + Hyaluronic Acid Daily Moisturizer,moisturizer,Amino acids + hyaluronic acid,16.20,https://www.sephora.com/ca/en/product/the-ordinary-deciem-natural-moisturizing-factors-ha-P427414
+oily,The INKEY List,Niacinamide Oil Control Serum,serum,Niacinamide,18.00,https://www.sephora.com/ca/en/product/the-inkey-list-niacinamide-oil-control-serum-P464815
+oily,The INKEY List,Salicylic Acid Cleanser,cleanser,Salicylic acid,20.00,https://www.sephora.com/ca/en/product/the-inkey-list-salicylic-acid-cleanser-P464814
+oily,innisfree,Daily UV Defense Korean Sunscreen Lotion SPF 50+,sunscreen,Green tea + cica (SPF 50+),24.50,https://www.sephora.com/ca/en/product/daily-uv-defense-sunscreen-lotion-spf-50-P525186
+oily,SEPHORA COLLECTION,CLEAR & PURIFY - 8HR Oil Control Moisturizer with Prebiotics + Polyglutamic Acid,moisturizer,Polyglutamic acid + prebiotics,27.00,https://www.sephora.com/ca/en/product/8hr-oil-control-moisturizer-P525645
+combination,The Ordinary,Niacinamide 10% + Zinc 1% Serum for Oily Skin,serum,Niacinamide + zinc,6.60,https://www.sephora.com/ca/en/product/the-ordinary-deciem-niacinamide-10-zinc-1-P427417
+combination,The Ordinary,Hyaluronic Acid 2% + B5 Hydrating Serum with Ceramides,serum,Hyaluronic acid,12.00,https://www.sephora.com/ca/en/product/the-ordinary-hyaluronic-acid-2-b5-hydrating-serum-P427419
+combination,The Ordinary,Glucoside Gentle Foaming Cleanser for Oily Skin,cleanser,Gentle glucoside cleansers,14.80,https://www.sephora.com/ca/en/product/the-ordinary-glucoside-foaming-cleanser-P505274
+combination,The Ordinary,Azelaic Acid Suspension 10% Cream for Redness and Blemish-Prone Skin,treatment,Azelaic acid,15.80,https://www.sephora.com/ca/en/product/the-ordinary-deciem-azelaic-acid-suspension-10-P427411
+combination,The Ordinary,Glycolic Acid 7% Exfoliating and Brightening Daily Toner,toner,Glycolic acid,15.80,https://www.sephora.com/ca/en/product/the-ordinary-deciem-glycolic-acid-7-toning-solution-P427406
+combination,The Ordinary,Natural Moisturizing Factors + Hyaluronic Acid Daily Moisturizer,moisturizer,Amino acids + hyaluronic acid,16.20,https://www.sephora.com/ca/en/product/the-ordinary-deciem-natural-moisturizing-factors-ha-P427414
+combination,SEPHORA COLLECTION,Gentle Jelly Cleanser with Prebiotics,cleanser,Prebiotics,19.00,https://www.sephora.com/ca/en/product/gentle-jelly-cleanser-P514790
+combination,BYOMA,Moisturizing Gel Cream,moisturizer,Ceramides + niacinamide,22.00,https://www.sephora.com/ca/en/product/byoma-moisturizing-gel-cream-50ml-P521835
+combination,The INKEY List,360 Clarifying Serum with Dioic & Salicylic Acid,serum,Salicylic acid + dioic acid,24.00,https://www.sephora.com/ca/en/product/inkey-360-clarifying-serum-with-dioic-and-salicylic-acid-P517593
+combination,innisfree,Daily UV Defense Korean Sunscreen Lotion SPF 50+,sunscreen,Green tea + cica (SPF 50+),24.50,https://www.sephora.com/ca/en/product/daily-uv-defense-sunscreen-lotion-spf-50-P525186
+combination,SEPHORA COLLECTION,CLEAR & PURIFY - 8HR Oil Control Moisturizer with Prebiotics + Polyglutamic Acid,moisturizer,Polyglutamic acid + prebiotics,27.00,https://www.sephora.com/ca/en/product/8hr-oil-control-moisturizer-P525645
+dry,The Ordinary,Hyaluronic Acid 2% + B5 Hydrating Serum with Ceramides,serum,Hyaluronic acid,12.00,https://www.sephora.com/ca/en/product/the-ordinary-hyaluronic-acid-2-b5-hydrating-serum-P427419
+dry,The Ordinary,Natural Moisturizing Factors + Hyaluronic Acid Daily Moisturizer,moisturizer,Amino acids + hyaluronic acid,16.20,https://www.sephora.com/ca/en/product/the-ordinary-deciem-natural-moisturizing-factors-ha-P427414
+dry,The Ordinary,Rice Lipids + Ectoin Microemulsion Moisturizer for Soothing Hydration & Reduced Redness,moisturizer,Rice lipids + ectoin,17.80,https://www.sephora.com/ca/en/product/rice-lipids-ectoin-microemulsion-P520808
+dry,BYOMA,Milky Oil Cleanser,cleanser,Squalane + plant oils,19.00,https://www.sephora.com/ca/en/product/byoma-milky-oil-cleanser-100ml-P521834
+dry,BYOMA,Hydrating Milky Toner,toner,Polyglutamic acid,22.00,https://www.sephora.com/ca/en/product/byoma-hydrating-milky-toner-150ml-P521829
+dry,The INKEY List,Ectoin Hydro-Barrier Serum,serum,Ectoin,23.00,https://www.sephora.com/ca/en/product/ectoin-hydro-barrier-serum-P514824
+dry,The INKEY List,Oat Makeup Removing Cleansing Balm,cleanser,Oat kernel oil,23.00,https://www.sephora.com/ca/en/product/the-inkey-list-oat-cleansing-balm-P525855
+dry,BYOMA,Barrier + Repair Treatment,treatment,Ectoin + squalane,26.00,https://www.sephora.com/ca/en/product/byoma-barrier-repair-treatment-P521815
+dry,BYOMA,Hydrating Recovery Oil,face oil,Squalane,26.00,https://www.sephora.com/ca/en/product/byoma-hydrating-recovery-oil-30ml-P521830
+dry,The Ordinary,Natural Moisturizing Factors + PhytoCeramides Rich Moisturizer,moisturizer,PhytoCeramides + moisturizing factors,26.50,https://www.sephora.com/ca/en/product/the-ordinary-natural-moisturizing-factors-phytoceramides-moisture-rich-surface-hydration-P505136
+dry,SEPHORA COLLECTION,Daily Sunscreen Cream SPF 30,sunscreen,Zinc oxide + shea butter (SPF 30),27.00,https://www.sephora.com/ca/en/product/daily-sunscreen-cream-spf-30-P520684
+normal,The Ordinary,Hyaluronic Acid 2% + B5 Hydrating Serum with Ceramides,serum,Hyaluronic acid,12.00,https://www.sephora.com/ca/en/product/the-ordinary-hyaluronic-acid-2-b5-hydrating-serum-P427419
+normal,The Ordinary,Natural Moisturizing Factors + Hyaluronic Acid Daily Moisturizer,moisturizer,Amino acids + hyaluronic acid,16.20,https://www.sephora.com/ca/en/product/the-ordinary-deciem-natural-moisturizing-factors-ha-P427414
+normal,The INKEY List,Hyaluronic Acid Hydrating Serum,serum,Hyaluronic acid,18.00,https://www.sephora.com/ca/en/product/the-inkey-list-hyaluronic-acid-hydrating-serum-P464807
+normal,SEPHORA COLLECTION,Gentle Jelly Cleanser with Prebiotics,cleanser,Prebiotics,19.00,https://www.sephora.com/ca/en/product/gentle-jelly-cleanser-P514790
+normal,BYOMA,Milky Oil Cleanser,cleanser,Squalane + plant oils,19.00,https://www.sephora.com/ca/en/product/byoma-milky-oil-cleanser-100ml-P521834
+normal,BYOMA,Hydrating Milky Toner,toner,Polyglutamic acid,22.00,https://www.sephora.com/ca/en/product/byoma-hydrating-milky-toner-150ml-P521829
+normal,BYOMA,Moisturizing Gel Cream,moisturizer,Ceramides + niacinamide,22.00,https://www.sephora.com/ca/en/product/byoma-moisturizing-gel-cream-50ml-P521835
+normal,BYOMA,Hydrating Milky Moisturizer,moisturizer,Hyaluronic acid + centella,23.00,https://www.sephora.com/ca/en/product/byoma-hydrating-milky-moisturizer-P521828
+normal,The INKEY List,Oat Makeup Removing Cleansing Balm,cleanser,Oat kernel oil,23.00,https://www.sephora.com/ca/en/product/the-inkey-list-oat-cleansing-balm-P525855
+normal,innisfree,Daily UV Defense Korean Sunscreen Lotion SPF 50+,sunscreen,Green tea + cica (SPF 50+),24.50,https://www.sephora.com/ca/en/product/daily-uv-defense-sunscreen-lotion-spf-50-P525186
+normal,SEPHORA COLLECTION,Soothing Moisturizer with Hyaluronic Acid,moisturizer,Hyaluronic acid + centella,27.00,https://www.sephora.com/ca/en/product/soothing-moisturizer-with-hyaluronic-acid-P509965
+sensitive,The Ordinary,Azelaic Acid Suspension 10% Cream for Redness and Blemish-Prone Skin,treatment,Azelaic acid,15.80,https://www.sephora.com/ca/en/product/the-ordinary-deciem-azelaic-acid-suspension-10-P427411
+sensitive,The Ordinary,Rice Lipids + Ectoin Microemulsion Moisturizer for Soothing Hydration & Reduced Redness,moisturizer,Rice lipids + ectoin,17.80,https://www.sephora.com/ca/en/product/rice-lipids-ectoin-microemulsion-P520808
+sensitive,BYOMA,Milky Oil Cleanser,cleanser,Squalane + plant oils,19.00,https://www.sephora.com/ca/en/product/byoma-milky-oil-cleanser-100ml-P521834
+sensitive,BYOMA,Hydrating Milky Toner,toner,Polyglutamic acid,22.00,https://www.sephora.com/ca/en/product/byoma-hydrating-milky-toner-150ml-P521829
+sensitive,BYOMA,Hydrating Milky Moisturizer,moisturizer,Hyaluronic acid + centella,23.00,https://www.sephora.com/ca/en/product/byoma-hydrating-milky-moisturizer-P521828
+sensitive,The Ordinary,Soothing & Barrier Support Serum for Sensitive Skin Hydration,serum,Centella asiatica,25.80,https://www.sephora.com/ca/en/product/soothing-barrier-support-serum-P508000
+sensitive,BYOMA,Barrier + Repair Treatment,treatment,Ectoin + squalane,26.00,https://www.sephora.com/ca/en/product/byoma-barrier-repair-treatment-P521815
+sensitive,BYOMA,Hydrating Recovery Oil,face oil,Squalane,26.00,https://www.sephora.com/ca/en/product/byoma-hydrating-recovery-oil-30ml-P521830
+sensitive,SEPHORA COLLECTION,Hydrating Cica Express Repair Care Cream,moisturizer,Centella asiatica,27.00,https://www.sephora.com/ca/en/product/sephora-collection-hydrating-cica-express-repair-care-cream-P512786
+sensitive,Tower 28 Beauty,SOS FaceGuard SPF 30 Mineral Sunscreen,sunscreen,Zinc oxide + ceramides (SPF 30),48.00,https://www.sephora.com/ca/en/product/sos-spf-daily-face-guard-broad-spectrum-spf-30-P516658
+sensitive,Dr. Jart+,Cicapair™ Sensitive Skin Moisturizer for Redness,moisturizer,Cica (centella) + niacinamide,70.00,https://www.sephora.com/ca/en/product/cicapair-sensitive-skin-moisturizer-for-redness-P411539
