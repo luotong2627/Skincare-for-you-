@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skincare for you!</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#EEF3F0;color:#1B2B26;font-family:'Inter',system-ui,sans-serif}
+  button,input{font-family:inherit}
+  button{cursor:pointer}
+  button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #1F5C4A;outline-offset:2px}
+  [hidden]{display:none!important}
+  .wrap{max-width:1180px;margin:0 auto;padding:40px 24px 56px;display:flex;flex-direction:column;gap:28px}
+  h1{margin:0;font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:40px;line-height:1.1}
+  .lead{margin:8px 0 0;font-size:17px;line-height:1.5;color:#3F5049;max-width:640px}
+  .layout{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+  nav{flex:0 0 300px;max-width:100%;display:flex;flex-direction:column;gap:10px}
+  nav h2{margin:0 0 4px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#3F5049}
+  .skin{display:block;text-decoration:none;width:100%;text-align:left;min-height:44px;padding:14px 16px;border-radius:14px;font-size:15px;border:1px solid #C9D8CF;background:#fff;color:#1B2B26}
+  .skin .n{display:block;font-size:17px;font-weight:600}
+  .skin .b{display:block;font-size:14px;line-height:1.4;margin-top:2px}
+  .skin[aria-pressed="true"]{background:#1F5C4A;border-color:#1F5C4A;color:#fff}
+  .panel{--bg:#fff;--ink:#1B2B26;--muted:#43544D;--accent:#1F5C4A;--soft:#EAF3EE;--line:#D2E0D8;
+    flex:999 1 560px;min-width:0;padding:28px;border-radius:20px;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;gap:24px}
+  .panel.night{--bg:#1D2040;--ink:#F1F2FA;--muted:#C8CBE6;--accent:#B9BFFF;--soft:#2A2E5A;--line:#41467A}
+  .top{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+  .top h2{margin:0;font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:30px;line-height:1.15}
+  .top p{margin:4px 0 0;font-size:16px;line-height:1.5;color:var(--muted)}
+  .toggle{display:flex;gap:8px}
+  .toggle button{display:flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;font-size:15px;font-weight:600;border:1px solid var(--line);background:transparent;color:var(--ink)}
+  .toggle button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+  ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+  li{display:flex;gap:16px;align-items:flex-start;padding:16px;border-radius:14px;background:var(--soft)}
+  .num{flex:0 0 36px;height:36px;border-radius:18px;background:var(--accent);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:600}
+  .sn{display:block;font-size:17px;font-weight:600}
+  .sd{display:block;font-size:15px;line-height:1.5;color:var(--muted)}
+  .prod{border-top:1px solid var(--line);padding-top:8px}
+  .prod h3{margin:16px 0 12px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+  .grid a{display:flex;flex-direction:column;gap:4px;padding:16px;min-height:44px;border-radius:14px;border:1px solid var(--line);text-decoration:none;color:var(--ink);background:var(--bg)}
+  .grid .st{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .grid .pn{font-size:16px;font-weight:600;color:var(--accent);text-decoration:underline}
+  .grid .pt{font-size:14px;line-height:1.45;color:var(--muted)}
+  .grid .pr{margin-top:4px;font-size:15px;font-weight:600;color:var(--ink)}
+  .toggle a{display:flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:999px;font-size:15px;font-weight:600;border:1px solid var(--line);background:transparent;color:var(--ink);text-decoration:none}
+  .toggle a[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+  .note{margin:12px 0 0;font-size:13px;line-height:1.5;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Skincare for you!</h1>
+    <p class="lead">Pick your skin type to see the cheapest pick for each step and every Sephora Canada product, cheapest first.</p>
+  </header>
+  <div class="layout">
+    <nav aria-label="Skin types"><h2>Skin types</h2>
+      <div style="display:flex;flex-direction:column;gap:10px">
+      {% for s in skin_types %}
+        <a class="skin" href="/products?skin_type={{ s }}" aria-pressed="{{ 'true' if s == skin_type else 'false' }}"><span class="n">{{ s|capitalize }}</span></a>
+      {% endfor %}
+      </div>
+      <p class="note">More questions:<br>
+        <a href="/ingredient?q=niacinamide">Products with niacinamide</a><br>
+        <a href="/skin_types?name=Milky Oil Cleanser">Skin types for Milky Oil Cleanser</a></p>
+    </nav>
+    {% if skin_type is none %}
+    <section class="panel">
+      <div class="top"><div><h2>Welcome</h2><p>Choose your skin type in the menu to see the cheapest picks and every product, cheapest first.</p></div></div>
+    </section>
+    {% else %}
+    <section class="panel">
+      <div class="top">
+        <div><h2>{{ skin_type|capitalize }} skin</h2><p>{{ products|length }} products, sorted by {{ sort }}.</p></div>
+        <div class="toggle" role="group" aria-label="Sort by">
+          <a href="/products?skin_type={{ skin_type }}&sort=price" aria-pressed="{{ 'true' if sort == 'price' else 'false' }}">Price</a>
+          <a href="/products?skin_type={{ skin_type }}&sort=name" aria-pressed="{{ 'true' if sort == 'name' else 'false' }}">Name</a>
+        </div>
+      </div>
+      <ol>
+      {% for type, item in steps %}
+        <li><span class="num">{{ loop.index }}</span><div><span class="sn">{{ type|capitalize }}: {{ item[0] }}</span><span class="sd">{{ item[1] }} &middot; ${{ '%.2f'|format(item[3]) }} CAD (cheapest {{ type }} for {{ skin_type }} skin)</span></div></li>
+      {% endfor %}
+      </ol>
+      <div class="prod">
+        <h3>All products for {{ skin_type }} skin, by {{ sort }}</h3>
+        <div class="grid">
+        {% for p in products %}
+          <a href="{{ p[5] }}" target="_blank" rel="noopener"><span class="st">{{ p[2] }}</span><span class="pn">{{ p[0] }} &#8599;</span><span class="pt">{{ p[1] }} &middot; {{ p[3] }}</span><span class="pr">${{ '%.2f'|format(p[4]) }} CAD</span></a>
+        {% endfor %}
+        </div>
+        <p class="note">Sephora Canada prices in CAD, checked Nov 15, 2026.</p>
+      </div>
+    </section>
+    {% endif %}
+  </div>
+</div>
+</body>
+</html>
