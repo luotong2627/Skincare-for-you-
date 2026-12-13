@@ -18,7 +18,7 @@ A Flask + SQLite webapp. Choose a skin type and see Sephora Canada skincare prod
 4. Click any product card to see it on Sephora Canada.
 5. Try the two links under "More questions" in the left menu:
    - Products with niacinamide: http://127.0.0.1:5001/ingredient?q=niacinamide (change the word after `q=` to search any ingredient)
-   - Skin types for a product: http://127.0.0.1:5001/skin_types?name=Milky Oil Cleanser (change the name after `name=` to look up any product)
+   - Skin types for a product: http://127.0.0.1:5001/skin_types?name=Milky%20Oil%20Cleanser (change the name after `name=` to look up any product)
 
 ## Files
 - `app.py`: all the Python (the database, my Milestone 1 functions, and the routes).
@@ -34,6 +34,6 @@ The app is deployed on PythonAnywhere: https://codingstuff.pythonanywhere.com
 
 The two extra routes also work on the live site:
 - https://codingstuff.pythonanywhere.com/ingredient?q=niacinamide
-- https://codingstuff.pythonanywhere.com/skin_types?name=Milky Oil Cleanser
+- https://codingstuff.pythonanywhere.com/skin_types?name=Milky%20Oil%20Cleanser
 
 The code is also on GitHub: https://github.com/luotong2627/Skincare-for-you-
